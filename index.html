@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YOU MATTER.</title>
+
+<style>
+
+    body {
+        background-color: #DCEBFF;
+        color: #1E376B;
+        font-family: Arial, 
+sans-serif;
+    }
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px 35px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1E376B;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #1E376B;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 25px;
+}
+
+.hero {
+    padding: 65px 80px;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 520px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+     .hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+.hero button {
+            background-color: #1E376B;
+            color: #FFFFFF;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background-color: #31558F;
+        }
+
+.hero-visual img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    border-radius: 25px;
+}
+    .visual-card {
+            background-color: #FFFFFF;
+            padding: 35px;
+            border-radius: 25px;
+            text-align: center;
+            max-width: 260px;
+            box-shadow: 0 8px 20px rgba(30, 55, 107, 0.10);
+        }
+
+        .visual-card h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .visual-card p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+.signs {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .signs h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .signs-intro {
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        .signs-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .sign-card {
+            background-color: #FFFFFF;
+            padding: 25px;
+            border-radius: 20px;
+            width: 220px;
+            text-align: left;
+        }
+
+        .sign-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .sign-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+        }
+.about {
+            background-color: #FFFFFF;
+            padding: 70px 60px;
+            border-radius: 30px;
+            margin: 20px 40px;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 850px;
+        }
+
+.signs {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .signs h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .signs-intro {
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        .signs-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .sign-card {
+            background-color: #FFFFFF;
+            padding: 25px;
+            border-radius: 20px;
+            width: 220px;
+            text-align: left;
+        }
+
+        .sign-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .sign-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+.self-care {
+            background-color: #FFFFFF;
+            padding: 70px 40px;
+            margin: 20px 40px;
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        .self-care h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .self-care-intro {
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: 0 auto 35px;
+        }
+
+        .care-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .care-card {
+            background-color: #DCEBFF;
+            padding: 25px;
+            border-radius: 20px;
+            width: 220px;
+            text-align: left;
+        }
+
+        .care-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .care-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+.support {
+    background-color: #FFFFFF;
+    margin: 20px 40px;
+    padding: 70px 60px;
+    border-radius: 30px;
+}
+
+.support-visual {
+    max-width: 420px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.support-visual img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 25px;
+}
+
+.support-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.support h2 {
+    font-size: 36px;
+    color: #1E376B;
+    margin-bottom: 20px;
+}
+
+.support p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.support h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.support ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+.resources {
+    background-color: #DCEBFF;
+    margin: 20px 40px;
+    padding: 70px 60px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.resources h2 {
+    color: #1E376B;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.resources-intro {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.resource-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.resource-card {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 25px;
+    flex: 1;
+    min-width: 240px;
+    max-width: 380px;
+    text-align: left;
+}
+
+.resource-card h3 {
+    color: #1E376B;
+    font-size: 21px;
+}
+
+.resource-card h4 {
+    color: #315FA0;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.resource-card p {
+    line-height: 1.7;
+}
+
+.emergency-note {
+    margin-top: 30px;
+    font-weight: bold;
+    color: #1E376B;
+}
+
+.references {
+    background-color: #FFFFFF;
+    margin: 20px 40px;
+    padding: 60px;
+    border-radius: 30px;
+}
+
+.references h2 {
+    color: #1E376B;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.references p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.references ul {
+    padding-left: 25px;
+    line-height: 2.2;
+}
+
+.references a {
+    color: #315FA0;
+    text-decoration: none;
+}
+
+.references a:hover {
+    text-decoration: underline;
+}
+footer {
+    background-color: #1E376B;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.learn-more-btn {
+    display: inline-block;
+    background-color: #1E376B;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.learn-more-btn:hover {
+    background-color: #15294F;
+}
+
+.about-visual {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.about-visual img {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 25px;
+}
+</style>
+</head><body id="home">
+
+    <header>
+        <h1>YOU MATTER.</h1>
+      <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+<a href="#signs">Signs</a>
+    <a href="#self-care">Self-Care</a>
+    <a href="#support">Find Support</a>
+</nav>
+    </header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Your Mental Health Matters.</h2>
+
+        <p>
+            You deserve to be heard, understood, and supported.
+            No matter what you're going through, your feelings matter.
+        </p>
+
+        <a href="#about" class="learn-more-btn">Learn More</a>
+   </div>
+
+      <div class="hero-visual">
+    <img src="hero-illustration.png"
+         alt="Two young people having a supportive conversation">
+</div>
+   </section>
+
+   <section class="about" id="about">
+
+    <div class="about-visual">
+        <img src="./about-illustration.png"
+             alt="Young people supporting one another">
+    </div>
+
+    <h2>Why Mental Health Matters</h2>
+
+    <p>
+        Mental health is just as important as physical health.
+        It affects how we think, feel, handle stress, and connect
+        with the people around us. But sometimes, we don't give
+        it the same attention and care.
+    </p>
+
+    <p>
+        For many young people, school, family expectations,
+        friendships, and personal struggles can become overwhelming.
+        That's why it's important to understand mental health
+        and know that asking for help is nothing to be ashamed of.
+    </p>
+
+<h3>How Mental Health Affects Everyday Life</h3>
+
+<p>
+    Mental health affects more than just how we feel. It can influence
+    our concentration, decisions, relationships, motivation, and the way
+    we handle everyday challenges. When we take care of our mental
+    well-being, we give ourselves a better chance to grow, learn, and
+    build healthy relationships with others.
+</p>
+
+<h3>Understanding and Acceptance</h3>
+
+<p>
+    Everyone experiences difficult emotions from time to time, and
+    struggling does not make someone weak. Mental health challenges
+    should never be a reason for shame or judgment. By learning to
+    understand mental health, we can create a more supportive
+    environment where people feel safe expressing themselves and
+    asking for help.
+</p>
+
+
+</section>
+
+   <section class="signs" id="signs">
+        <h2>When Something Doesn't Feel Right</h2>
+
+        <p class="signs-intro">
+            Sometimes, struggling with mental health isn't always obvious.
+            It can show through changes in how we feel, think, or act.
+            Here are a few signs worth paying attention to.
+        </p>
+
+        <div class="signs-container">
+
+            <div class="sign-card">
+                <h3>Emotional Changes</h3>
+                <p>
+                    Feeling sad, anxious, overwhelmed, easily irritated,
+                    or experiencing sudden changes in mood.
+                </p>
+            </div>
+
+            <div class="sign-card">
+                <h3>Changes in Behavior</h3>
+                <p>
+                    Avoiding friends, losing interest in things you enjoy,
+                    or becoming unusually withdrawn.
+                </p>
+            </div>
+
+            <div class="sign-card">
+                <h3>Physical Changes</h3>
+                <p>
+                    Having trouble sleeping, feeling exhausted,
+                    or experiencing frequent headaches and body aches.
+                </p>
+            </div>
+
+            <div class="sign-card">
+                <h3>Difficulty Focusing</h3>
+                <p>
+                    Struggling to concentrate, feeling confused,
+                    or having a harder time keeping up with daily tasks.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+<section class="self-care" id="self-care">
+        <h2>Small Ways to Take Care of Yourself</h2>
+
+        <p class="self-care-intro">
+            Taking care of your mental health doesn't always mean
+            making big changes. Sometimes, it's the little things
+            you do for yourself that make a difference.
+        </p>
+
+        <div class="care-container">
+
+            <div class="care-card">
+                <h3>Take a Break</h3>
+                <p>
+                    Give yourself time to rest when things get overwhelming.
+                    You don't have to be productive all the time.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>Talk to Someone</h3>
+                <p>
+                    Share what you're feeling with someone you trust.
+                    You don't have to deal with everything on your own.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>Make Time for Yourself</h3>
+                <p>
+                    Do something you enjoy, whether it's listening to music,
+                    drawing, reading, or simply relaxing.
+                </p>
+            </div>
+
+            <div class="care-card">
+                <h3>Look After Your Body</h3>
+                <p>
+                    Try to get enough sleep, eat regular meals,
+                    stay hydrated, and move around when you can.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+<section class="support" id="support">
+
+    <div class="support-visual">
+        <img src="./support-illustration.png"
+             alt="A person listening and offering support to a friend">
+    </div>
+
+    <div class="support-content">
+        <h2>You Don't Have to Do It Alone.</h2>
+
+        <p>
+            It's not always easy to talk about what you're going through.
+            You might feel scared, confused, or worried that other people
+            won't understand. But you deserve support, and you don't have
+            to wait until things get worse before reaching out.
+        </p>
+
+<h3>It's Okay to Ask for Help</h3>
+
+<p>
+    Sometimes, we convince ourselves that we have to handle everything
+    alone. We might be afraid of being misunderstood, judged, or becoming
+    a burden to others. But asking for help is not a sign of weakness.
+    It is a step toward understanding what we're experiencing and
+    finding ways to feel better.
+</p>
+
+        <h3>Taking the First Step</h3>
+
+        <ul>
+            <li>Talk to someone you trust, like a friend, family member, or teacher.</li>
+            <li>Reach out to a school counselor or mental health professional.</li>
+            <li>Be honest about how you've been feeling, even if it's difficult to explain.</li>
+            <li>If someone opens up to you, listen without judging them.</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="resources" id="resources">
+    <h2>Mental Health Resources in the Philippines</h2>
+
+    <p class="resources-intro">
+        If you or someone you know needs support, these services
+        are available in the Philippines. Reaching out is a good first step.
+    </p>
+
+    <div class="resource-cards">
+
+        <div class="resource-card">
+            <h3>National Center for Mental Health (NCMH)</h3>
+            <h4>1553</h4>
+            <p>24/7 Crisis Hotline</p>
+            <p>Mobile: 0917-899-8727</p>
+            <p>Mobile: 0919-057-1553</p>
+        </div>
+
+        <div class="resource-card">
+            <h3>DSWD WiSUPPORT</h3>
+            <h4>0918-912-2813</h4>
+            <p>Monday to Friday, 8 AM–5 PM</p>
+            <p>Email: wisupport@dswd.gov.ph</p>
+            <p>Provides psychosocial support and referrals.</p>
+        </div>
+
+    </div>
+
+    <p class="emergency-note">
+        If someone is in immediate danger, contact emergency services at 911.
+    </p>
+</section>
+
+<section class="references" id="references">
+    <h2>References & Sources</h2>
+
+    <p>
+        The information on this website is based on the following
+        sources. Visit them to learn more about mental health and
+        available support services.
+    </p>
+
+    <ul>
+        <li>
+            <a href="https://www.unicef.org/philippines/stories/beyond-silence" target="_blank">
+                UNICEF Philippines - Beyond the Silence
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.unicef.org/philippines/stories/four-things-you-can-do-support-your-teens-mental-health" target="_blank">
+                UNICEF - Four Things You Can Do to Support Your Teen's Mental Health
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.unicef.org/youthledaction/mental-wellness" target="_blank">
+                UNICEF - Mental Wellness as a Young Changemaker
+            </a>
+        </li>
+
+        <li>
+            <a href="https://ekwentomo.dswd.gov.ph/" target="_blank">
+                DSWD - WiSUPPORT
+            </a>
+        </li>
+
+        <li>
+            <a href="https://ncmh.gov.ph/" target="_blank">
+                National Center for Mental Health
+            </a>
+        </li>
+    </ul>
+</section>
+
+<footer>
+    <h3>YOU MATTER.</h3>
+    <p>Your mental health matters. You are not alone.</p>
+    <p>© 2026 YOU MATTER. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
